@@ -1,0 +1,20 @@
+{
+  "name": "awkward0",
+  "package": "awkward0",
+  "version": "1.0.0",
+  "title": "مكتبة awkward0 — مكتبة awkward0 للغة APL للغة APL",
+  "description": "مكتبة awkward0 للغة APL. كلمات عربية للغة APL تلف حزمة awkward0.",
+  "entry": "awkward0_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awkward0"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awkward0"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awkward0"
+}
