@@ -3,7 +3,7 @@
  "package": "awkward0",
  "version": "1.0.0",
  "title": "مكتبة awkward0 للغة APL",
- "description": "مكتبة awkward0 للغة APL. كلمات عربية للغة APL تلف حزمة awkward0.",
+ "description": "معالجة مصفوفات البيانات المركبة بأسماء عربية: التحويل إلى Arrow وParquet وقراءة مخططاتها.",
  "entry": "awkward0_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
